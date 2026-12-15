@@ -72,6 +72,16 @@ Missed a week? It happens. Just catch up and let us know, don't vanish. 🙏
 
 ---
 
+## 🤖 Using AI
+
+You're welcome to use AI tools like ChatGPT, Claude or Copilot. We use them too. Use them to explain concepts, help you understand an error, or walk you through code you're stuck on.
+
+What you **can't** do is ask AI to write your solution and submit it as your own. The point of this project is for *you* to learn, and copy-pasted answers won't teach you anything.
+
+A simple rule: **if you can't explain a line of your code, don't submit it.** We will be checking submissions with AI detection tools, and we may ask you to walk us through your work on the check-in call.
+
+---
+
 ## 🆘 Getting help
 
 - **Stuck?** Ask in the group. **No question is too basic.** If you're confused, someone else probably is too.
