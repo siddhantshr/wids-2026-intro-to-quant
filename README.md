@@ -55,7 +55,8 @@ Then open `week1/week1_starter.ipynb` in the browser tab that opens. Next time, 
 wids-2026/
 ├── README.md                  ← you are here
 └── week1/
-    └── week1_starter.ipynb    ← Week 1: market data, returns, volatility
+    ├── week1_starter.ipynb    ← Week 1 lesson: market data, returns, volatility
+    └── task.md                ← Week 1 task to submit
 ```
 
 ---
@@ -63,7 +64,7 @@ wids-2026/
 ## ✅ How each week works
 
 1. **Start of the week:** new material is added here. Work through the starter notebook first. It explains everything step by step.
-2. **During the week:** do the task at the end of the notebook at your own pace (around 4–6 hours a week).
+2. **During the week:** do the week's task (`task.md` in the week's folder) at your own pace (around 4–6 hours a week).
 3. **Weekly check-in call:** we go over the week's ideas, a few of you share your work, and we answer questions. Time: `<DAY, TIME>`
 4. **Submit** your notebook by **Sunday night**: `<SUBMISSION LINK>`
 
