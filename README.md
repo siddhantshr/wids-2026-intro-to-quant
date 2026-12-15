@@ -37,8 +37,8 @@ Nothing to install. All you need is a Google account.
 You need **Python 3.10+** installed.
 
 ```bash
-git clone <REPO_URL>
-cd wids-2026
+git clone https://github.com/siddhantshr/wids-2026-intro-to-quant.git
+cd wids-2026-intro-to-quant
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install yfinance pandas numpy matplotlib jupyter
@@ -52,7 +52,7 @@ Then open `week1/week1_starter.ipynb` in the browser tab that opens. Next time, 
 ## 📂 What's in this repo
 
 ```
-wids-2026/
+wids-2026-intro-to-quant/
 ├── README.md                  ← you are here
 └── week1/
     ├── week1_starter.ipynb    ← Week 1 lesson: market data, returns, volatility
@@ -65,8 +65,8 @@ wids-2026/
 
 1. **Start of the week:** new material is added here. Work through the starter notebook first. It explains everything step by step.
 2. **During the week:** do the week's task (`task.md` in the week's folder) at your own pace (around 4–6 hours a week).
-3. **Weekly check-in call:** we go over the week's ideas, a few of you share your work, and we answer questions. Time: `<DAY, TIME>`
-4. **Submit** your notebook by **Sunday night**: `<SUBMISSION LINK>`
+3. **Weekly check-in call:** we go over the week's ideas, a few of you share your work, and we answer questions. The time will be shared in the group.
+4. **Submit** your notebook by **Sunday night**. The submission link will be shared in the group.
 
 Missed a week? It happens. Just catch up and let us know, don't vanish. 🙏
 
@@ -74,7 +74,7 @@ Missed a week? It happens. Just catch up and let us know, don't vanish. 🙏
 
 ## 🆘 Getting help
 
-- **Stuck?** Ask in the group: `<GROUP LINK>`. **No question is too basic.** If you're confused, someone else probably is too.
+- **Stuck?** Ask in the group. **No question is too basic.** If you're confused, someone else probably is too.
 - When asking about an error, paste the **full error message** and the code cell that caused it.
 - Common fixes:
   - **`yfinance` returns an empty table:** run `pip install -U yfinance` and try again, or wait a minute (Yahoo sometimes rate-limits).

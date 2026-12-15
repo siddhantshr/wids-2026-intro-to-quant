@@ -1,6 +1,6 @@
 # Week 1 Task
 
-**Due:** Sunday night. Submit your notebook using the link in the main README.
+**Due:** Sunday night. Submit your notebook using the link shared in the group.
 
 This week is about getting comfortable with real market data. By the end, you should be able to download stock prices, plot them, and say something sensible about how risky each stock was.
 
