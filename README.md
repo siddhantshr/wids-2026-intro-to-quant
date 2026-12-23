@@ -54,9 +54,14 @@ Then open `week1/week1_starter.ipynb` in the browser tab that opens. Next time, 
 ```
 wids-2026-intro-to-quant/
 ├── README.md                  ← you are here
-└── week1/
-    ├── week1_starter.ipynb    ← Week 1 lesson: market data, returns, volatility
-    └── task.md                ← Week 1 task to submit
+├── resources/
+│   └── pandas_matplotlib_guide.pdf   ← beginner's guide, start here if you're new to Python
+├── week1/
+│   ├── week1_starter.ipynb    ← Week 1 lesson: market data, returns, volatility
+│   └── task.md                ← Week 1 task to submit
+└── week2/
+    ├── week2_starter.ipynb    ← Week 2 lesson: moving averages, trends, predictability
+    └── task.md                ← Week 2 task to submit
 ```
 
 ---
